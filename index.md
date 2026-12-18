@@ -19,6 +19,7 @@ layout: default
 * [Chapter 13](./memo/chapter-13.html): 최고의 정신 치료는 ‘복수’다.
 * [Chapter 14](./memo/chapter-14.html): 학연과 지연.
 * [Chapter 15](./memo/chapter-15.html): 청량리의 추억.
+* [Chapter 16](./memo/chapter-16.html): 아시아나항공 합병을 바라보며.
 
 ---
 
