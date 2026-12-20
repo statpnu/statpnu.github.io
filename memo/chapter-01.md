@@ -1,6 +1,6 @@
 ---
 layout: default
-title: KAIST에서 있었던 일
+title: KAIST에서 있었던 일 (이종원, 엄윤용
 ---
 <html>
 <HEAD>
